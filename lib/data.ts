@@ -160,6 +160,7 @@ environmental protection, and community sharing. <br/> <br/>
         <li>Developed reusable UI components with shadcn for design consistency</li>
         <li>Use auto loading when scrolling to avoid overloading when data is too much</li>
         <li>Use Zustand to manage the state of the app</li>
+        <li>Each transaction will have a separate QR code, users will scan this code to authenticate the transaction</li>
       </ul>
       `,
         role: `
@@ -174,6 +175,7 @@ environmental protection, and community sharing. <br/> <br/>
         techStack: [
             'React Native',
             'React',
+            'Axios',
             'Tailwind CSS',
             'Shadcn UI',
             'Expo',
@@ -195,44 +197,60 @@ environmental protection, and community sharing. <br/> <br/>
     {
         title: 'LoPhim',
         slug: 'lo-phim',
-        techStack: ['Vue.js', 'Tailwind CSS', 'Firebase'],
-        thumbnail: '/projects/thumbnail/lophim.png',
-        longThumbnail: '/projects/long/epikcart.jpg',
-        images: [
-            '/projects/images/epikcart-1.png',
-            '/projects/images/epikcart-2.png',
-            '/projects/images/epikcart-3.png',
-            '/projects/images/epikcart-4.png',
-            '/projects/images/epikcart-5.png',
+        techStack: [
+            'Vue.js',
+            'Tailwind CSS',
+            'Axios',
+            'Firebase',
+            'Shadcn UI',
+            'Vercel',
+            'Font Awesome',
+            'Pinia',
         ],
-        liveUrl: 'https://demo.epikcart.siphertech.com/',
-        year: 2023,
-        description: `Epikcart is a feature-rich, scalable e-commerce platform tailored for large businesses. It features dynamic product filtering, multi-language support with RTL, advanced inventory management, order tracking, and refund systems, offering a comprehensive solution for multi-vendor operations.`,
-        role: `As the frontend developer in a team of five, I: <br/>
-        - Built the frontend from scratch using React, Redux, RTK Query, and Tailwind CSS.<br/>
-        - Developed dynamic filtering logic for the product search page with admin-configurable parameters.<br/>
-        - Integrated multi-language support with React i18n, including RTL handling.<br/>
-        - Delivered a responsive, user-friendly interface in collaboration with the UI/UX designer.`,
+        thumbnail: '/projects/thumbnail/lophim.png',
+        longThumbnail: '/projects/long/lophim.jpg',
+        images: [
+            '/projects/images/lophim-1.png',
+            '/projects/images/lophim-2.png',
+            '/projects/images/lophim-3.png',
+            '/projects/images/lophim-4.png',
+            '/projects/images/lophim-5.png',
+            '/projects/images/lophim-6.png',
+        ],
+        liveUrl: 'https://vue-project-phi-five.vercel.app/',
+        year: 2025,
+        description: `Online movie site with tens of thousands of movies, updated daily with new movies`,
+        role: `As the frontend developer, I: <br/>
+        - Built the frontend from scratch using Vue.js, Shadcn UI, and Tailwind CSS<br/>
+        - Make API calls to get data from 3rd parties<br/>
+        - Use Pinia to manage the state of the app<br/>
+        - Apply Lazy loading to reduce data loading time<br/>
+        - Delivered a responsive, user-friendly interface in collaboration with the UI/UX designer`,
     },
     {
         title: 'FPT Academic Blog',
         slug: 'fpt-academic-blog',
         techStack: ['React', 'Framer Motion', 'MUI'],
         thumbnail: '/projects/thumbnail/academicblog.png',
-        longThumbnail: '/projects/long/resume-roaster.jpg',
+        longThumbnail: '/projects/long/academicblog.png',
         images: [
-            '/projects/images/resume-roaster-1.png',
-            '/projects/images/resume-roaster-2.png',
-            '/projects/images/resume-roaster-3.png',
+            '/projects/images/academicblog-1.png',
+            '/projects/images/academicblog-2.png',
+            '/projects/images/academicblog-3.png',
+            '/projects/images/academicblog-4.png',
+            '/projects/images/academicblog-5.png',
+            '/projects/images/academicblog-6.png',
         ],
-        liveUrl: 'https://resume-roaster.vercel.app/',
+        liveUrl: 'https://github.com/DanhYeuLapTrinh/fpt-academic-blog-ui.git',
         year: 2023,
         description:
-            'Resume Roaster is a web application designed to provide tailored resume feedback and professional writing services. Built with Next.js, PostgreSQL, Prisma, and Tailwind CSS, it integrates GPT-4 for AI-powered recommendations. The platform also includes peer-to-peer reviews with a points-based system, fostering a collaborative and engaging experience. Targeting freshers, experienced professionals, and programmers, it helps optimize resumes for job-specific success.',
-        role: `As the sole developer and business owner, I:<br/>
-        - Designed and developed the platform end-to-end using Next.js, PostgreSQL, Prisma, and Tailwind CSS.<br/>
-        - Integrated GPT-4 for AI-driven feedback and insights.<br/>
-        - Implemented complex SQL queries, including one to identify the top two resumes based on user points.`,
+            'The "Academic Blog at FPTU" project is envisioned to create a dynamic online platform that caters to the needs of students and lecturers at FPT University',
+        role: `As the sole developer I:<br/>
+        - Design on Figma and build on the drawing using ReactJs, MUI<br/>
+        - Use Infinite Loading to continuously load new data as the user scrolls down the page or list<br/>
+        - Users can comment and vote on academic articles<br/>
+        - Use the TinyMCE text editor to make posting convenient and easy<br/>
+        - Easy to use website for administrators`,
     },
 ];
 
