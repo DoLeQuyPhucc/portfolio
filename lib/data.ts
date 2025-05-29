@@ -4,17 +4,13 @@ export const GENERAL_INFO = {
     email: 'phucdlq@gmail.com',
 
     emailSubject: "Let's collaborate on a project",
-    emailBody: 'Hi PHUC DEV, I am reaching out to you because...',
-
-    oldPortfolio: 'https://www.legacy.me.toinfinite.dev',
-    upworkProfile: 'https://www.upwork.com/freelancers/PHUC DEV',
+    emailBody: 'Hi Do Le Quy Phuc, I am reaching out to you because...',
 };
 
 export const SOCIAL_LINKS = [
-    { name: 'github', url: 'https://github.com/PHUC DEV' },
-    { name: 'linkedin', url: 'https://www.linkedin.com/in/PHUC DEV' },
-    { name: 'facebook', url: 'https://www.facebook.com/PHUC DEV.2000' },
-    { name: 'Old Version', url: GENERAL_INFO.oldPortfolio },
+    { name: 'github', url: 'https://github.com/DoLeQuyPhucc' },
+    { name: 'linkedin', url: 'https://www.linkedin.com/in/dolequyphuc/' },
+    { name: 'facebook', url: 'https://www.facebook.com/phuc.do.5823/' },
 ];
 
 export const MY_STACK = {
