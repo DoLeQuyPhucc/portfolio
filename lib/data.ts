@@ -28,7 +28,7 @@ export const MY_STACK = {
             icon: '/logo/ts.png',
         },
         {
-            name: 'React',
+            name: 'React & RN',
             icon: '/logo/react.png',
         },
         {
@@ -36,12 +36,29 @@ export const MY_STACK = {
             icon: '/logo/next.png',
         },
         {
+            name: 'Vue.js',
+            icon: '/logo/vuejs.png',
+        },
+        {
             name: 'Redux',
             icon: '/logo/redux.png',
         },
+
         {
             name: 'Tailwind CSS',
             icon: '/logo/tailwind.png',
+        },
+        {
+            name: 'Ant Design',
+            icon: '/logo/antd.svg',
+        },
+        {
+            name: 'Shadcn',
+            icon: '/logo/shadcn-ui.png',
+        },
+        {
+            name: 'MUI',
+            icon: '/logo/mui.png',
         },
         {
             name: 'GSAP',
@@ -58,6 +75,18 @@ export const MY_STACK = {
         {
             name: 'Bootstrap',
             icon: '/logo/bootstrap.svg',
+        },
+        {
+            name: 'HTML',
+            icon: '/logo/html.png',
+        },
+        {
+            name: 'CSS',
+            icon: '/logo/css.png',
+        },
+        {
+            name: 'Zustand',
+            icon: '/logo/zustand.png',
         },
     ],
     backend: [
@@ -76,20 +105,12 @@ export const MY_STACK = {
     ],
     database: [
         {
-            name: 'MySQL',
-            icon: '/logo/mysql.svg',
-        },
-        {
             name: 'PostgreSQL',
             icon: '/logo/postgreSQL.png',
         },
         {
             name: 'MongoDB',
             icon: '/logo/mongodb.svg',
-        },
-        {
-            name: 'Prisma',
-            icon: '/logo/prisma.png',
         },
     ],
     tools: [
@@ -104,6 +125,10 @@ export const MY_STACK = {
         {
             name: 'AWS',
             icon: '/logo/aws.png',
+        },
+        {
+            name: 'n8n',
+            icon: '/logo/n8n.png',
         },
     ],
 };
@@ -286,23 +311,13 @@ export const PROJECTS: IProject[] = [
 
 export const MY_EXPERIENCE = [
     {
-        title: 'Software Engineer (Frontend)',
-        company: 'Strativ AB',
-        duration: 'Dec 2024 - Present',
+        title: 'Frontend Developer (Freelance)',
+        company: 'REVA',
+        duration: 'Nov 2024 - Present',
     },
     {
-        title: 'Frontend Developer',
-        company: 'Epikcoders',
-        duration: 'Oct 2023 - Nov 2024',
-    },
-    {
-        title: 'FRONTEND ENGINEER',
-        company: 'Anchorblock Technology',
-        duration: 'Oct 2022 - Sep 2023',
-    },
-    {
-        title: 'Frontend Developer (Part-time)',
-        company: 'Branex IT',
-        duration: 'Jan 2022 - Oct 2022',
+        title: 'Frontend Developer (Intern)',
+        company: 'FPT Software',
+        duration: 'Jan 2024 - May 2024',
     },
 ];

@@ -67,7 +67,7 @@ const AboutMe = () => {
                 <div className="grid md:grid-cols-12 mt-9">
                     <div className="md:col-span-5">
                         <p className="text-5xl slide-up-and-fade">
-                            Hi, I&apos;m PHUC DEV.
+                            Hi, I&apos;m Do Le Quy Phuc.
                         </p>
                     </div>
                     <div className="md:col-span-7">

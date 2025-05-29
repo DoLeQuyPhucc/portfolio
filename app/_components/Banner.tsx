@@ -6,6 +6,7 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
 import React from 'react';
+import { Download } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -48,28 +49,26 @@ const Banner = () => {
                     <p className="banner-description slide-up-and-fade mt-6 text-lg text-muted-foreground">
                         Hi! I&apos;m{' '}
                         <span className="font-medium text-foreground">
-                            PHUC DEV
+                            Do Le Quy Phuc
                         </span>
-                        . A creative Frontend Developer with 3+ years of
+                        . A creative Frontend Developer with 1+ years of
                         experience in building high-performance, scalable, and
                         responsive web solutions.
                     </p>
-                    <Button
-                        as="link"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        href={GENERAL_INFO.upworkProfile}
-                        variant="primary"
-                        className="mt-9 banner-button slide-up-and-fade"
+                    <a
+                        href="/DoLeQuyPhuc-CV.pdf"
+                        download
+                        className="mt-9 banner-button slide-up-and-fade h-12 px-4 inline-flex justify-center items-center gap-2 text-lg uppercase font-anton tracking-widest bg-primary text-primary-foreground hover:bg-primary-hover"
                     >
-                        Hire Me
-                    </Button>
+                        <Download size={16} />
+                        <span>Resume</span>
+                    </a>
                 </div>
 
                 <div className="md:absolute bottom-[10%] right-[4%] flex md:flex-col gap-4 md:gap-8 text-center md:text-right">
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            3+
+                            1+
                         </h5>
                         <p className="text-muted-foreground">
                             Years of Experience
@@ -77,7 +76,7 @@ const Banner = () => {
                     </div>
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            7+
+                            5+
                         </h5>
                         <p className="text-muted-foreground">
                             Completed Projects
@@ -85,7 +84,7 @@ const Banner = () => {
                     </div>
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            10K+
+                            5K+
                         </h5>
                         <p className="text-muted-foreground">Hours Worked</p>
                     </div>
