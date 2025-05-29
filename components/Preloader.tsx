@@ -175,13 +175,15 @@ const Preloader = () => {
             ))}
 
             <p className="name-text flex text-[20vw] lg:text-[200px] font-anton text-center absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 leading-none overflow-hidden z-10">
-                <span className="inline-block translate-y-full">S</span>
-                <span className="inline-block translate-y-full">H</span>
+                <span className="inline-block translate-y-full">P</span>
                 <span className="inline-block translate-y-full">O</span>
-                <span className="inline-block translate-y-full"> </span>
-                <span className="inline-block translate-y-full">D</span>
-                <span className="inline-block translate-y-full">E</span>
-                <span className="inline-block translate-y-full">V</span>
+                <span className="inline-block translate-y-full">R</span>
+                <span className="inline-block translate-y-full">T</span>
+                <span className="inline-block translate-y-full">F</span>
+                <span className="inline-block translate-y-full">O</span>
+                <span className="inline-block translate-y-full">L</span>
+                <span className="inline-block translate-y-full">I</span>
+                <span className="inline-block translate-y-full">O</span>
             </p>
         </div>
     );

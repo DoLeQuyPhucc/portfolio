@@ -1,7 +1,7 @@
 import { IProject } from '@/types';
 
 export const GENERAL_INFO = {
-    email: 'tasmirolislam@gmail.com',
+    email: 'phucdlq@gmail.com',
 
     emailSubject: "Let's collaborate on a project",
     emailBody: 'Hi PHUC DEV, I am reaching out to you because...',
@@ -141,43 +141,46 @@ export const PROJECTS: IProject[] = [
             'https://play.google.com/store/apps/details?id=com.phucdeptrai0508.giftexchangesystemmo&pcampaignid=web_share',
         year: 2025,
         description: `
-      A complete agency portfolio platform built for MTI Electronics to showcase their services, blog content, and product offerings. <br/> <br/>
+      EGS is an app that enables safe, easy donation and exchange of unused items, promoting reuse,
+environmental protection, and community sharing. <br/> <br/>
       
       Key Features:<br/>
       <ul>
-        <li>🛠️ Service Display System: Interactive service showcase with synchronized sliders</li>
-        <li>✍️ Blog Management: SEO-friendly blog with categorization and search</li>
-        <li>🛒 Product Catalog: Organized product display with filtering capabilities</li>
+        <li>🛠️ Easy Access To Items: Users can find items on the home interface and search bar</li>
         <li>📱 Fully Responsive: Optimized for all device sizes</li>
-        <li>⚡ Fast Performance: Optimized Next.js frontend with ISR (Incremental Static Regeneration)</li>
+        <li>✍️ User-friendly Administration Page: Admin can manage items, users, item categories and statistics of the entire system</li>
+        <li>🤖 Using AI: The system uses AI to detect inappropriate images or words in posts</li>
+        <li>⚡ Easily Get Notified: Users can receive notifications like request, requester has arrived and 1 call coming from transaction</li>
       </ul><br/>
       
       Technical Highlights:
       <ul>
-        <li>Implemented complex slider synchronization logic using Swiper.js</li>
-        <li>Customized Payload CMS admin panel for intuitive content management</li>
+        <li>Real-time calling through Agora</li>
+        <li>Easy to navigate through the Goong.io platform map</li>
         <li>Developed reusable UI components with shadcn for design consistency</li>
-        <li>Configured efficient data fetching strategies in Next.js</li>
+        <li>Use auto loading when scrolling to avoid overloading when data is too much</li>
+        <li>Use Zustand to manage the state of the app</li>
       </ul>
       `,
         role: `
-      Full-Stack Developer <br/>
-      Owned the entire development lifecycle:
+      Frontend Developer <br/>
       <ul>
-        <li>✅ Backend: Configured Payload CMS with custom collections for services, blogs, and products</li>
-        <li>🎨 Frontend: Built all UI components using Tailwind CSS and shadcn</li>
+        <li>✅ Frontend: Built all UI components using Tailwind CSS, Shadcn UI and React Native using Expo</li>
         <li>🔄 State Management: Implemented client-side data fetching and caching</li>
-        <li>🖥️ CMS Customization: Created admin interfaces for content editors</li>
-        <li>🚀 Deployment: Set up CI/CD pipeline for Vercel hosting</li>
-        <li>🧩 Third-Party Integration: Added Swiper.js for interactive sliders</li>
+        <li>🧩 Third-Party Integration: Added Agora and Goong.io for real-time calling and map</li>
+        <li>🔍 Performance Optimization: Used auto loading when scrolling to avoid overloading when data is too much</li>
       </ul>
       `,
         techStack: [
             'React Native',
             'React',
             'Tailwind CSS',
-            'shadcn',
+            'Shadcn UI',
+            'Expo',
             'Netlify',
+            'Cloudinary',
+            'Agora',
+            'Goong.io',
         ],
         thumbnail: '/projects/thumbnail/egs-system.webp',
         longThumbnail: '/projects/long/egs-system.webp',
@@ -193,7 +196,7 @@ export const PROJECTS: IProject[] = [
         title: 'LoPhim',
         slug: 'lo-phim',
         techStack: ['Vue.js', 'Tailwind CSS', 'Firebase'],
-        thumbnail: '/projects/thumbnail/epikcart.jpg',
+        thumbnail: '/projects/thumbnail/lophim.png',
         longThumbnail: '/projects/long/epikcart.jpg',
         images: [
             '/projects/images/epikcart-1.png',
@@ -212,10 +215,10 @@ export const PROJECTS: IProject[] = [
         - Delivered a responsive, user-friendly interface in collaboration with the UI/UX designer.`,
     },
     {
-        title: 'FPT Academ Blog',
+        title: 'FPT Academic Blog',
         slug: 'fpt-academic-blog',
         techStack: ['React', 'Framer Motion', 'MUI'],
-        thumbnail: '/projects/thumbnail/resume-roaster.jpg',
+        thumbnail: '/projects/thumbnail/academicblog.png',
         longThumbnail: '/projects/long/resume-roaster.jpg',
         images: [
             '/projects/images/resume-roaster-1.png',
