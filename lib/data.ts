@@ -126,6 +126,10 @@ export const MY_STACK = {
             name: 'n8n',
             icon: '/logo/n8n.png',
         },
+        {
+            name: 'Figma',
+            icon: '/logo/figma.png',
+        },
     ],
 };
 
