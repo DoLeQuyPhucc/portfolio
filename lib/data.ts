@@ -256,9 +256,14 @@ environmental protection, and community sharing. <br/> <br/>
 
 export const MY_EXPERIENCE = [
     {
+        title: 'Frontend Developer',
+        company: 'BMD Solutions',
+        duration: 'Aug 2025 - Present',
+    },
+    {
         title: 'Frontend Developer (Freelance)',
         company: 'Enterprise REVA',
-        duration: 'Nov 2024 - Present',
+        duration: 'Nov 2024 - Jun 2025',
     },
     {
         title: 'Frontend Developer (Intern)',
